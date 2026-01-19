@@ -448,8 +448,10 @@ async function handleFileImport(event) {
 function toggleMobileMenu() {
     const sidebar = document.getElementById('sidebar');
     const overlay = document.querySelector('.sidebar-overlay');
+    const menuToggle = document.getElementById('menuToggle');
 
     sidebar.classList.toggle('open');
+    menuToggle.classList.toggle('hidden');
 
     if (!overlay) {
         const newOverlay = document.createElement('div');
@@ -465,8 +467,10 @@ function toggleMobileMenu() {
 function closeMobileMenu() {
     const sidebar = document.getElementById('sidebar');
     const overlay = document.querySelector('.sidebar-overlay');
+    const menuToggle = document.getElementById('menuToggle');
 
     sidebar.classList.remove('open');
+    menuToggle.classList.remove('hidden');
     if (overlay) overlay.classList.remove('active');
 }
 

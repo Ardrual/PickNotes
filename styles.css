@@ -554,8 +554,16 @@ body {
         box-shadow: var(--shadow-lg);
     }
 
+    .sidebar-header {
+        padding-left: 16px;
+    }
+
     .mobile-menu-toggle {
         display: flex;
+    }
+
+    .mobile-menu-toggle.hidden {
+        display: none;
     }
 
     .editor-container {
